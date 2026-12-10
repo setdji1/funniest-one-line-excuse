@@ -7,7 +7,7 @@ an excuse for being late so funny it deserves to work.
 
 import os
 
-EXCUSE = "My punctuality died this morning \u2014 I was late because I stopped to attend its funeral."
+EXCUSE = "My alarm clock filed for divorce, took the snooze button, and left me single, snoozeless, and late."
 
 
 def main() -> None:
